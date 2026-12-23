@@ -1,0 +1,9 @@
+{
+  "description": "Markup applied as if it were margin. gapPct is in margin percentage points.",
+  "cases": [
+    { "markupPct": 20, "actualMarginPct": 16.666667, "gapPct": 3.333333, "requiredMarkupPct": 25, "alert": true },
+    { "markupPct": 25, "actualMarginPct": 20, "gapPct": 5, "requiredMarkupPct": 33.333333, "alert": true },
+    { "markupPct": 50, "actualMarginPct": 33.333333, "gapPct": 16.666667, "requiredMarkupPct": 100, "alert": true },
+    { "markupPct": 0, "actualMarginPct": 0, "gapPct": 0, "requiredMarkupPct": 0, "alert": false }
+  ]
+}

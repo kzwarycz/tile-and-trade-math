@@ -1,0 +1,97 @@
+{
+  "description": "Worked cases cross-checked against the shipped BudiBuilder calculation engine. Areas are square metres, weights kilograms, dimensions millimetres.",
+  "cases": [
+    {
+      "name": "20 m2 offset brick, cementitious, 10 mm notch",
+      "input": {
+        "netAreaM2": 20,
+        "tile": { "lengthMm": 600, "widthMm": 300 },
+        "jointMm": 3,
+        "groutDepthMm": 8,
+        "boxCoverageM2": 1.08,
+        "layout": "offsetBrick",
+        "groutType": "cementitious",
+        "notchMm": 10,
+        "atticPct": 0
+      },
+      "expect": {
+        "wastePct": 12,
+        "tilesAreaM2": 22.4,
+        "orderAreaM2": 22.4,
+        "boxes": 21,
+        "groutTotalKg": 4.32,
+        "groutDisplayKg": 4.3,
+        "adhesiveTotalKg": 80
+      }
+    },
+    {
+      "name": "20 m2 chevron, epoxy, 10 mm notch",
+      "input": {
+        "netAreaM2": 20,
+        "tile": { "lengthMm": 600, "widthMm": 300 },
+        "jointMm": 3,
+        "groutDepthMm": 8,
+        "boxCoverageM2": 1.08,
+        "layout": "chevron",
+        "groutType": "epoxy",
+        "notchMm": 10,
+        "atticPct": 0
+      },
+      "expect": {
+        "wastePct": 18,
+        "tilesAreaM2": 23.6,
+        "orderAreaM2": 23.6,
+        "boxes": 22,
+        "boxesPerHand": 11,
+        "groutTotalKg": 3.84,
+        "groutDisplayKg": 3.8,
+        "adhesiveTotalKg": 80
+      }
+    },
+    {
+      "name": "20 m2 straight, cementitious, 4 mm notch, 10% spare stock",
+      "input": {
+        "netAreaM2": 20,
+        "tile": { "lengthMm": 600, "widthMm": 300 },
+        "jointMm": 3,
+        "groutDepthMm": 8,
+        "boxCoverageM2": 1.08,
+        "layout": "straight",
+        "groutType": "cementitious",
+        "notchMm": 4,
+        "atticPct": 10
+      },
+      "expect": {
+        "wastePct": 10,
+        "tilesAreaM2": 22,
+        "orderAreaM2": 24.2,
+        "boxes": 23,
+        "groutTotalKg": 4.32,
+        "groutDisplayKg": 4.3,
+        "adhesiveTotalKg": 36
+      }
+    },
+    {
+      "name": "100 m2 straight, cementitious, 8 mm notch",
+      "input": {
+        "netAreaM2": 100,
+        "tile": { "lengthMm": 600, "widthMm": 300 },
+        "jointMm": 3,
+        "groutDepthMm": 8,
+        "boxCoverageM2": 1.08,
+        "layout": "straight",
+        "groutType": "cementitious",
+        "notchMm": 8,
+        "atticPct": 0
+      },
+      "expect": {
+        "wastePct": 10,
+        "tilesAreaM2": 110,
+        "orderAreaM2": 110,
+        "groutTotalKg": 21.6,
+        "groutDisplayKg": 21.6,
+        "adhesiveTotalKg": 320
+      }
+    }
+  ]
+}
