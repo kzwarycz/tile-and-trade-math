@@ -5,7 +5,7 @@
     "": {
       "name": "tile-and-trade-math",
       "devDependencies": {
-        "@types/bun": "latest",
+        "@types/bun": "1.5.0",
         "typescript": "^5",
       },
     },
